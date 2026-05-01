@@ -1,0 +1,12 @@
+services:
+  ranom-ledger:
+    build: .
+    env_file:
+      - .env
+    volumes:
+      - ./credentials.json:/app/credentials.json:ro
+      - ./token.json:/app/token.json
+      - ./data:/app/data
+      - ./downloads:/app/downloads
+      - ./logs:/app/logs
+    command: ["--help"]

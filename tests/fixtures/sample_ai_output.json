@@ -1,0 +1,15 @@
+{
+  "date": "2026-04-05",
+  "vendor": "TaxBandits",
+  "description": "1099 filing",
+  "amount_usd": 19.95,
+  "tax_usd": null,
+  "currency": "USD",
+  "receipt_number": null,
+  "payment_method": null,
+  "last4": null,
+  "category_guess": "Legal & Accounting",
+  "business_purpose": "Tax filing",
+  "notes": null,
+  "confidence": 0.93
+}

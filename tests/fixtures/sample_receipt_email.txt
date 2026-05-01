@@ -1,0 +1,10 @@
+From: receipts@taxbandits.com
+To: ranomvoice@gmail.com
+Subject: Your TaxBandits receipt
+Date: Sun, 5 Apr 2026 10:15:00 -0500
+
+TaxBandits
+Receipt
+Date: 2026-04-05
+Total: $19.95
+Description: 1099 filing
